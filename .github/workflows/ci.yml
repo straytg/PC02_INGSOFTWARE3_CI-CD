@@ -1,0 +1,25 @@
+name: CI/CD Ejercicio 3
+on:
+  push:
+    branches: [ main ]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Clonar repositorio
+        uses: actions/checkout@v3
+
+      - name: 2. Configurar Node 18
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+
+      - name: 3. Instalar dependencias
+        run: npm ci
+
+      - name: 4. Ejecutar Jest
+        run: npm test
+
+      - name: 5. Mensaje de Despliegue
+        if: success()
+        run: echo " Deploy exitoso"

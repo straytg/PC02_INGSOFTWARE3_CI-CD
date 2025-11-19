@@ -1,0 +1,24 @@
+{
+  "name": "pc02_ingsoftware3_ci-cd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/straytg/PC02_INGSOFTWARE3_CI-CD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/straytg/PC02_INGSOFTWARE3_CI-CD/issues"
+  },
+  "homepage": "https://github.com/straytg/PC02_INGSOFTWARE3_CI-CD#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
